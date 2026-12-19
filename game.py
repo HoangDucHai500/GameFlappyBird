@@ -1,21 +1,3 @@
-"""
-Flappy Bird - viet bang Python + pygame (co Cai dat: am thanh + do sang)
-Cai dat:  pip install pygame
-Chay:     python flappy_bird.py
-
-Dieu khien:
-  SPACE / Mui ten len / Click chuot : vo canh (nhay len)
-  R                                 : choi lai khi thua
-  S hoac click bieu tuong banh rang : mo Cai dat (o man hinh bat dau / Game Over)
-  ESC                               : thoat (hoac quay lai tu Cai dat)
-
-Trong Cai dat:
-  Mui ten LEN/XUONG : chon muc
-  Mui ten TRAI/PHAI : chinh gia tri / bat tat
-  Hoac dung chuot: click, keo thanh truot
-Cai dat duoc luu vao file flappy_settings.json
-"""
-
 import json
 import math
 import os
